@@ -16,7 +16,7 @@
     "bcryptjs": "^3.0.2",
     "jest": "^30.0.4",
     "jsonwebtoken": "^9.0.2",
-    "next": "15.3.3",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "ts-node": "^10.9.2"
